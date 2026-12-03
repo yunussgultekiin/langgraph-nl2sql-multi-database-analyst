@@ -1,0 +1,15 @@
+.env
+data/.env
+__pycache__
+*.pyc
+node_modules
+.next
+.venv
+venv
+.idea
+.vscode
+.DS_Store
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
